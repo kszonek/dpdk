@@ -12,6 +12,11 @@ pip install -U \
   llama-index-embeddings-huggingface \
   transformers
 
+# webui deps
+pip install -U \
+  fastapi \
+  uvicorn
+
 # torch vision to run on cpu, can be used with GPU as well, not tested yet
 pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
 
